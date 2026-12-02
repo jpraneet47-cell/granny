@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101b20">
+    <title>G1175: Granary Hypsometer</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <main class="game-page">
+      <header class="page-heading">
+        <p class="eyebrow">FIELD INSTRUMENTS DIVISION · EST. 1897</p>
+        <h1>G1175 <span>Granary Hypsometer</span></h1>
+      </header>
+
+      <section class="game-frame" aria-label="Granary Hypsometer game">
+        <canvas id="game" width="1120" height="700" tabindex="0"
+          aria-label="Platform game. Use arrow keys or A and D to move, W and S to climb, and hold and release Space to take a reading.">
+          Your browser does not support HTML Canvas.
+        </canvas>
+      </section>
+
+      <nav class="game-controls" aria-label="Game controls">
+        <button id="start-button" class="control-button control-button--primary" type="button">Start expedition</button>
+        <button id="restart-button" class="control-button" type="button">Restart</button>
+        <button id="mute-button" class="control-button" type="button" aria-pressed="false">Sound on</button>
+      </nav>
+
+      <footer class="page-footer">
+        <span>MEASURE THE HEIGHT. MIND THE PRESSURE.</span>
+        <span>ARROWS / A D MOVE <i>·</i> W S CLIMB <i>·</i> HOLD &amp; RELEASE SPACE TO BOIL <i>·</i> SHIFT DASH</span>
+      </footer>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
